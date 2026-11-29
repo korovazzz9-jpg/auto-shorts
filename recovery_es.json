@@ -2,57 +2,6 @@
   "pending": null,
   "attempts": [
     {
-      "id": "36750287933:1",
-      "at": "2026-09-30T17:18:02.259075+00:00",
-      "outcome": "published",
-      "resumed": false,
-      "title": "El terremoto de 1783 que levantó el fondo del mar de Calabria 😱",
-      "episode": "2026-09-30T17:18:02.259075+00:00",
-      "slot": "2026-09-30T17:17:00+00:00",
-      "video_id": "wyFdbIcWBmY",
-      "selection": {
-        "filter_version": 3,
-        "retries": 0,
-        "retry_recovered": 0,
-        "unknown_usage_attempts": 0,
-        "retry_input_tokens": 0,
-        "retry_output_tokens": 0,
-        "retry_reasons": null,
-        "reused_selections": 0,
-        "extra_searches": 0,
-        "downloaded_scenes": 6,
-        "backup_scenes": 1,
-        "extra_input_tokens": 0,
-        "extra_output_tokens": 0,
-        "initial_scenes": 5,
-        "source_errors": null,
-        "source_candidates": {
-          "pexels": 50,
-          "pixabay": 5,
-          "coverr": 0
-        },
-        "downloaded_sources": {
-          "pexels": 6
-        },
-        "stock_cache_hits": 0,
-        "beats": 5,
-        "vetted": 5,
-        "cache_hits": 0,
-        "no_preview": 0,
-        "api_error": 0,
-        "unparsed": 0,
-        "rejected": 0,
-        "bypass": false,
-        "vision_calls": 5,
-        "no_candidates": 0,
-        "search_error": 0,
-        "input_tokens": 24211,
-        "output_tokens": 270,
-        "target_scenes": 6
-      },
-      "error": null
-    },
-    {
       "id": "36771536306:1",
       "at": "2026-09-30T20:17:54.703897+00:00",
       "outcome": "published",
@@ -15424,6 +15373,58 @@
         "target_scenes": 6
       },
       "error": "Эпизод брошен: 2/6 сцен после 3 попыток. Следующий прогон возьмёт новый сценарий."
+    },
+    {
+      "id": "46316930362:1",
+      "at": "2026-11-29T22:18:06.547293+00:00",
+      "outcome": "published",
+      "resumed": false,
+      "title": "¿Los babilonios sabían calcular el tiempo en el cielo en 400 a.C.? 🤯",
+      "episode": "2026-11-29T22:18:06.547293+00:00",
+      "slot": "2026-11-29T22:17:00+00:00",
+      "video_id": "vrAU84hch9k",
+      "selection": {
+        "filter_version": 3,
+        "retries": 0,
+        "retry_recovered": 0,
+        "unknown_usage_attempts": 0,
+        "retry_input_tokens": 0,
+        "retry_output_tokens": 0,
+        "retry_reasons": null,
+        "reused_selections": 0,
+        "extra_searches": 2,
+        "downloaded_scenes": 6,
+        "backup_scenes": 0,
+        "extra_input_tokens": 8845,
+        "extra_output_tokens": 128,
+        "initial_scenes": 4,
+        "opening_vetted": false,
+        "source_errors": null,
+        "source_candidates": {
+          "pexels": 69,
+          "pixabay": 4,
+          "coverr": 0
+        },
+        "downloaded_sources": {
+          "pexels": 6
+        },
+        "stock_cache_hits": 0,
+        "beats": 7,
+        "vetted": 6,
+        "cache_hits": 0,
+        "no_preview": 0,
+        "api_error": 0,
+        "unparsed": 0,
+        "rejected": 1,
+        "bypass": false,
+        "vision_calls": 7,
+        "no_candidates": 0,
+        "search_error": 0,
+        "input_tokens": 32686,
+        "output_tokens": 338,
+        "target_scenes": 6
+      },
+      "error": null
     }
   ]
 }
