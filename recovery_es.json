@@ -1,130 +1,6 @@
 {
-  "pending": {
-    "data": {
-      "title": "El pez arquero que vuela fuera del agua para cazar 😱",
-      "title_opener": "the-x",
-      "title_intensity": "extreme",
-      "hook_text": "¿Puede un pez volar?",
-      "hook_template": "sounds-fake",
-      "emotional_tone": "impossible",
-      "script": "Un pez saltó fuera del agua y atrapó un pájaro en el aire. El pez arquero, Toxotes jaculatrix, vive en manglares del sudeste asiático y ya era famoso por disparar chorros de agua para derribar insectos. Pero en 2014, investigadores en Singapur grabaron algo más: el pez saltó hasta 30 centímetros fuera del agua y cazó presas vivas directamente con la boca. Ningún otro pez de su tipo hace esto. ¿Hubiera creído ese video si no existiera la grabación? Y por eso.",
-      "word_count": 80,
-      "search_summary": "El pez arquero Toxotes jaculatrix salta fuera del agua para cazar presas en el aire, documentado en Singapur en 2014.",
-      "comment_question": "¿Le creerías a alguien que te dijera que un pez saltó a atrapar un pájaro? 🐟",
-      "source_note": "PLOS ONE, estudio Universidad Nacional de Singapur, 2014",
-      "source_url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0110460",
-      "visual_card": null,
-      "loop_connectors": [
-        "why",
-        "how"
-      ],
-      "tags": [
-        "pez arquero",
-        "toxotes jaculatrix",
-        "animales increíbles",
-        "datos curiosos animales",
-        "peces voladores",
-        "curiosidades del reino animal",
-        "animales raros",
-        "datos en 30 segundos",
-        "pez arquero en acuario",
-        "animales increíbles del mundo"
-      ],
-      "hashtags": [
-        "#datoscuriosos",
-        "#shorts",
-        "#reinoanimal",
-        "#pezarquero",
-        "#animalesincreibles"
-      ],
-      "video_queries": [
-        "archerfish jumping out of water",
-        "archerfish spitting water insect",
-        "mangrove fish Southeast Asia",
-        "archerfish catching prey aerial slow motion"
-      ],
-      "has_loop": true,
-      "topic": "the animal kingdom",
-      "structure": "historical-story",
-      "niche_styled": true,
-      "title_variant": "narrative",
-      "hashtag_position": "end"
-    },
-    "pending_pair": null,
-    "pair_start_mode": false,
-    "selections": {
-      "46fab8b97e34f6149dacb71dd09c0af18893bb298e7338eb5e11f37c9e8f7107": [
-        {
-          "link": "https://videos.pexels.com/video-files/37522527/15897598_1080_1920_60fps.mp4",
-          "id": 37522527,
-          "preview": "https://images.pexels.com/videos/37522527/cox-cox-s-bazar-sea-beach-cox-s-bazar--37522527.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=1200&w=630",
-          "source": "pexels"
-        }
-      ],
-      "2033d2f599515ba7d3233ab9c31bdb301a18dd780ee4496c7b0b51346a62eff3": [
-        {
-          "link": "https://videos.pexels.com/video-files/27727753/12212216_1080_1920_30fps.mp4",
-          "id": 27727753,
-          "preview": "https://images.pexels.com/videos/27727753/aquarium-catching-fish-underwater-footage-water-plant-27727753.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=1200&w=630",
-          "source": "pexels"
-        }
-      ]
-    },
-    "status": "prepared",
-    "created": "2026-11-29T13:18:19.697592+00:00"
-  },
+  "pending": null,
   "attempts": [
-    {
-      "id": "36720534613:1",
-      "at": "2026-09-30T13:18:29.593380+00:00",
-      "outcome": "published",
-      "resumed": false,
-      "title": "¿El niño inca enterrado vivo para detener un eclipse? 😱",
-      "episode": "2026-09-30T13:18:29.593380+00:00",
-      "slot": "2026-09-30T13:17:00+00:00",
-      "video_id": "V_XleZ3pIkY",
-      "selection": {
-        "filter_version": 3,
-        "retries": 0,
-        "retry_recovered": 0,
-        "unknown_usage_attempts": 0,
-        "retry_input_tokens": 0,
-        "retry_output_tokens": 0,
-        "retry_reasons": null,
-        "reused_selections": 0,
-        "extra_searches": 0,
-        "downloaded_scenes": 6,
-        "backup_scenes": 1,
-        "extra_input_tokens": 0,
-        "extra_output_tokens": 0,
-        "initial_scenes": 5,
-        "source_errors": null,
-        "source_candidates": {
-          "pexels": 48,
-          "pixabay": 7,
-          "coverr": 0
-        },
-        "downloaded_sources": {
-          "pexels": 6
-        },
-        "stock_cache_hits": 0,
-        "beats": 5,
-        "vetted": 5,
-        "cache_hits": 0,
-        "no_preview": 0,
-        "api_error": 0,
-        "unparsed": 0,
-        "rejected": 0,
-        "bypass": false,
-        "vision_calls": 5,
-        "no_candidates": 0,
-        "search_error": 0,
-        "input_tokens": 23649,
-        "output_tokens": 169,
-        "target_scenes": 6
-      },
-      "error": null
-    },
     {
       "id": "36750287933:1",
       "at": "2026-09-30T17:18:02.259075+00:00",
@@ -15496,6 +15372,58 @@
         "target_scenes": 6
       },
       "error": "Добор сцен продолжается: 2/6. Сценарий и одобренные клипы сохранены для следующей попытки."
+    },
+    {
+      "id": "46305635010:1",
+      "at": "2026-11-29T20:17:57.434462+00:00",
+      "outcome": "abandoned",
+      "resumed": true,
+      "title": "El pez arquero que vuela fuera del agua para cazar 😱",
+      "episode": "2026-11-29T13:18:19.697592+00:00",
+      "slot": "2026-11-29T20:17:00+00:00",
+      "video_id": null,
+      "selection": {
+        "filter_version": 3,
+        "retries": 0,
+        "retry_recovered": 0,
+        "unknown_usage_attempts": 0,
+        "retry_input_tokens": 0,
+        "retry_output_tokens": 0,
+        "retry_reasons": null,
+        "reused_selections": 2,
+        "extra_searches": 3,
+        "downloaded_scenes": 2,
+        "backup_scenes": 0,
+        "extra_input_tokens": 13768,
+        "extra_output_tokens": 192,
+        "initial_scenes": 2,
+        "opening_vetted": false,
+        "source_errors": null,
+        "source_candidates": {
+          "pexels": 50,
+          "pixabay": 1,
+          "coverr": 0
+        },
+        "downloaded_sources": {
+          "pexels": 2
+        },
+        "stock_cache_hits": 15,
+        "beats": 5,
+        "vetted": 0,
+        "cache_hits": 0,
+        "no_preview": 0,
+        "api_error": 0,
+        "unparsed": 0,
+        "rejected": 5,
+        "bypass": false,
+        "vision_calls": 5,
+        "no_candidates": 0,
+        "search_error": 0,
+        "input_tokens": 22579,
+        "output_tokens": 320,
+        "target_scenes": 6
+      },
+      "error": "Эпизод брошен: 2/6 сцен после 3 попыток. Следующий прогон возьмёт новый сценарий."
     }
   ]
 }
