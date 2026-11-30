@@ -1,5 +1,66 @@
 [
   {
+    "title": "¿Los lobos aúllan más fuerte cuando están solos? 😱",
+    "title_opener": "question",
+    "title_intensity": "extreme",
+    "hook_text": "El aullido que engaña a todos",
+    "hook_template": "sounds-fake",
+    "emotional_tone": "impossible",
+    "script": "Un lobo solitario suena más feroz que toda una manada — y lo hace a propósito. Los lobos modulan su aullido según si están solos o en grupo: solo, suben el volumen y varían el tono para sonar como varios. Un estudio de 2010 con lobos grises en Italia confirmó que el número de aullidos no importa — importa qué tan solo se siente el animal. Y lo más extraño: aúllan más cuando pierden a un compañero específico, no a la manada entera. ¿A quién extrañas tú así? Y así es como.",
+    "word_count": 80,
+    "search_summary": "Los lobos modulan su aullido para sonar como varios cuando están solos, confirmado en estudio con lobos grises en Italia en 2010.",
+    "comment_question": "¿Creías que aullaban solo para comunicarse con la manada? 🐺",
+    "source_note": "Palacios et al., Current Biology, 2015",
+    "source_url": "https://www.cell.com/current-biology/fulltext/S0960-9822(15)00151-6",
+    "visual_card": {
+      "type": "comparison",
+      "subject": "lobo solo vs manada",
+      "items": [
+        "Solo: más volumen, más tono",
+        "Manada: aullidos coordinados"
+      ],
+      "after_query": 3
+    },
+    "loop_connectors": [
+      "why",
+      "how"
+    ],
+    "tags": [
+      "lobos aullido",
+      "datos curiosos animales",
+      "comportamiento lobos",
+      "lobos grises",
+      "sabiasque",
+      "datos en 30 segundos",
+      "animales sorprendentes",
+      "curiosidades naturaleza",
+      "lobos aullidos",
+      "datos curiosos animales para niños",
+      "comportamiento de lobos en manada"
+    ],
+    "hashtags": [
+      "#shorts",
+      "#datoscuriosos",
+      "#lobos",
+      "#sabiasque",
+      "#naturaleza"
+    ],
+    "video_queries": [
+      "lone wolf howling close-up",
+      "wolf pack howling together",
+      "gray wolf vocalizing forest",
+      "wolf looking around alone night",
+      "wolves communicating howling wildlife"
+    ],
+    "has_loop": true,
+    "topic": "the human body",
+    "title_variant": "narrative",
+    "hashtag_position": "end",
+    "niche_styled": true,
+    "niche_recreated": true,
+    "recreated_from_niche": "_cWnvHqBqm0"
+  },
+  {
     "title": "¿La sonda Voyager 1 cruzó el límite del Sol en 2012? 😱",
     "title_opener": "question",
     "title_intensity": "extreme",
