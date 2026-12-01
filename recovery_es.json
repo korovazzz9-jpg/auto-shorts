@@ -1,139 +1,6 @@
 {
-  "pending": {
-    "data": {
-      "title": "El pez arquero apunta con exactitud antes de nacer 🤯",
-      "title_opener": "the-x",
-      "title_intensity": "extreme",
-      "hook_text": "Nace sabiendo disparar",
-      "hook_template": "sounds-fake",
-      "emotional_tone": "impossible",
-      "script": "Ahí adentro del agua, un pez está apuntando a un insecto en este momento. Es el pez arquero — dispara chorros de agua con una precisión de hasta 3 metros. No lo aprende: los juveniles nacen con el instinto activado desde el primer día. Lo perfeccionan disparando en grupo, copiando al mejor tirador del banco. Para cuando este video termina, ya practicó decenas de veces. ¿Tú cuántos intentos necesitaste para tu mejor habilidad? Y por eso exactamente.",
-      "word_count": 76,
-      "search_summary": "El pez arquero nace con instinto de disparo activado y perfecciona puntería copiando al mejor tirador del grupo.",
-      "comment_question": "¿Cuántos intentos necesitaste para dominar tu mejor habilidad? 🎯",
-      "source_note": "Schuster et al., Current Biology, 2006",
-      "source_url": "https://www.cell.com/current-biology/fulltext/S0960-9822(06)01774-8",
-      "visual_card": {
-        "type": "cycle",
-        "subject": "disparando en grupo",
-        "items": [
-          "con el instinto",
-          "en grupo",
-          "al mejor"
-        ],
-        "after_query": 3
-      },
-      "loop_connectors": [
-        "why",
-        "how"
-      ],
-      "tags": [
-        "pez arquero",
-        "animales increíbles",
-        "datos curiosos animales",
-        "curiosidades del reino animal",
-        "instinto animal",
-        "pez que dispara agua",
-        "datos en 30 segundos",
-        "hechos increíbles",
-        "pez arquero en acuario",
-        "animales increíbles del mundo",
-        "datos curiosos animales para niños"
-      ],
-      "hashtags": [
-        "#datoscuriosos",
-        "#reinoanimal",
-        "#pezarquero",
-        "#shorts"
-      ],
-      "video_queries": [
-        "archerfish shooting water insect",
-        "archerfish underwater close up",
-        "archerfish juvenile group aquarium",
-        "archerfish accuracy target hit"
-      ],
-      "has_loop": true,
-      "topic": "the animal kingdom",
-      "structure": "happening-now",
-      "niche_styled": true,
-      "title_variant": "narrative",
-      "hashtag_position": "end"
-    },
-    "pending_pair": null,
-    "pair_start_mode": false,
-    "selections": {
-      "3420ee9c8508db90dba45b8cb0a915c7ede1b051131cbbe8e9bbef99bdcb9374": [
-        {
-          "link": "https://videos.pexels.com/video-files/5800935/5800935-hd_1080_1920_15fps.mp4",
-          "id": 5800935,
-          "preview": "https://images.pexels.com/videos/5800935/pexels-photo-5800935.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=1200&w=630",
-          "source": "pexels"
-        }
-      ],
-      "b0b82818f96d79002d26665dccee26541228c4c203550b9442ae3b2366b5a9ed": [
-        {
-          "link": "https://videos.pexels.com/video-files/31840178/13564594_1080_1920_30fps.mp4",
-          "id": 31840178,
-          "preview": "https://images.pexels.com/videos/31840178/pexels-photo-31840178.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=1200&w=630",
-          "source": "pexels"
-        }
-      ]
-    },
-    "status": "prepared",
-    "created": "2026-11-30T20:18:30.439835+00:00"
-  },
+  "pending": null,
   "attempts": [
-    {
-      "id": "36920445395:1",
-      "at": "2026-10-01T20:18:09.114212+00:00",
-      "outcome": "published",
-      "resumed": false,
-      "title": "¿El pez que finge su propia muerte para cazar? 😱",
-      "episode": "2026-10-01T20:18:09.114212+00:00",
-      "slot": "2026-10-01T20:17:00+00:00",
-      "video_id": "ZCc864t9GFE",
-      "selection": {
-        "filter_version": 3,
-        "retries": 0,
-        "retry_recovered": 0,
-        "unknown_usage_attempts": 0,
-        "retry_input_tokens": 0,
-        "retry_output_tokens": 0,
-        "retry_reasons": null,
-        "reused_selections": 0,
-        "extra_searches": 3,
-        "downloaded_scenes": 4,
-        "backup_scenes": 1,
-        "extra_input_tokens": 13155,
-        "extra_output_tokens": 192,
-        "initial_scenes": 3,
-        "source_errors": null,
-        "source_candidates": {
-          "pexels": 76,
-          "pixabay": 2,
-          "coverr": 0
-        },
-        "downloaded_sources": {
-          "pexels": 4
-        },
-        "stock_cache_hits": 0,
-        "beats": 8,
-        "vetted": 3,
-        "cache_hits": 0,
-        "no_preview": 0,
-        "api_error": 0,
-        "unparsed": 0,
-        "rejected": 5,
-        "bypass": false,
-        "vision_calls": 8,
-        "no_candidates": 0,
-        "search_error": 0,
-        "input_tokens": 36233,
-        "output_tokens": 512,
-        "target_scenes": 6
-      },
-      "error": null
-    },
     {
       "id": "36934110060:1",
       "at": "2026-10-01T22:18:12.261902+00:00",
@@ -15511,6 +15378,58 @@
         "target_scenes": 5
       },
       "error": "Добор сцен продолжается: 2/6. Сценарий и одобренные клипы сохранены для следующей попытки."
+    },
+    {
+      "id": "46543931229:1",
+      "at": "2026-12-01T00:18:00.772960+00:00",
+      "outcome": "abandoned",
+      "resumed": true,
+      "title": "El pez arquero apunta con exactitud antes de nacer 🤯",
+      "episode": "2026-11-30T20:18:30.439835+00:00",
+      "slot": "2026-12-01T00:17:00+00:00",
+      "video_id": null,
+      "selection": {
+        "filter_version": 3,
+        "retries": 0,
+        "retry_recovered": 0,
+        "unknown_usage_attempts": 0,
+        "retry_input_tokens": 0,
+        "retry_output_tokens": 0,
+        "retry_reasons": null,
+        "reused_selections": 2,
+        "extra_searches": 3,
+        "downloaded_scenes": 2,
+        "backup_scenes": 0,
+        "extra_input_tokens": 8763,
+        "extra_output_tokens": 128,
+        "initial_scenes": 1,
+        "opening_vetted": false,
+        "source_errors": null,
+        "source_candidates": {
+          "pexels": 50,
+          "pixabay": 0,
+          "coverr": 0
+        },
+        "downloaded_sources": {
+          "pexels": 2
+        },
+        "stock_cache_hits": 15,
+        "beats": 5,
+        "vetted": 0,
+        "cache_hits": 0,
+        "no_preview": 0,
+        "api_error": 0,
+        "unparsed": 0,
+        "rejected": 5,
+        "bypass": false,
+        "vision_calls": 5,
+        "no_candidates": 0,
+        "search_error": 0,
+        "input_tokens": 21921,
+        "output_tokens": 320,
+        "target_scenes": 5
+      },
+      "error": "Эпизод брошен: 2/6 сцен после 3 попыток. Следующий прогон возьмёт новый сценарий."
     }
   ]
 }
