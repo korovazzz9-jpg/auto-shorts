@@ -1,56 +1,5 @@
 [
   {
-    "title": "¿La sonda Voyager 1 cruzó el límite del Sol en 2012? 😱",
-    "title_opener": "question",
-    "title_intensity": "extreme",
-    "hook_text": "Nadie esperaba este cruce",
-    "hook_template": "sounds-fake",
-    "emotional_tone": "awe",
-    "script": "Una sonda lanzada en 1977 cruzó el borde del sistema solar — y siguió avanzando. La Voyager 1 abandonó la heliosfera en agosto de 2012, convirtiéndose en el primer objeto humano en entrar al espacio interestelar. Viaja a 61,500 kilómetros por hora y aún nos manda señales. Pero aquí lo extraño: esas señales tardan más de 22 horas en llegar a la Tierra. ¿Te parece imposible que algo construido en los 70s todavía funcione en el espacio interestelar? Y por eso pasa.",
-    "word_count": 76,
-    "search_summary": "La sonda Voyager 1 cruzó la heliosfera en agosto de 2012 y entró al espacio interestelar, siendo el primer objeto humano en lograrlo.",
-    "comment_question": "¿Crees que la Voyager 1 seguirá funcionando cuando llegue a otra estrella? 🚀",
-    "source_note": "NASA JPL, confirmación oficial 2013",
-    "source_url": "https://www.nasa.gov/mission_pages/voyager/voyager20130912.html",
-    "visual_card": null,
-    "loop_connectors": [
-      "why",
-      "how"
-    ],
-    "tags": [
-      "datos curiosos",
-      "espacio",
-      "Voyager 1",
-      "heliosfera",
-      "espacio interestelar",
-      "sondas espaciales NASA",
-      "exploración espacial",
-      "hechos increíbles",
-      "datos curiosos de animales",
-      "voyager 19",
-      "espacio interestelar del universo"
-    ],
-    "hashtags": [
-      "#shorts",
-      "#datoscuriosos",
-      "#espacio",
-      "#voyager1",
-      "#nasa"
-    ],
-    "video_queries": [
-      "Voyager 1 spacecraft illustration",
-      "solar system boundary heliosphere animation",
-      "deep space signal transmission",
-      "spacecraft interstellar space NASA"
-    ],
-    "has_loop": true,
-    "topic": "space",
-    "structure": "myth-debunk",
-    "niche_styled": true,
-    "title_variant": "narrative",
-    "hashtag_position": "end"
-  },
-  {
     "title": "El pez arquero que aprendió a cazar en grupo 😱",
     "title_opener": "the-x",
     "title_intensity": "mild",
