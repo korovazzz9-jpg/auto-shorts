@@ -1,15 +1,5 @@
 [
   {
-    "id": "fV0LZ_ppupo-1789518263",
-    "topic": "ancient history",
-    "part_a_video_id": "fV0LZ_ppupo",
-    "part_a_title": "El faraón que ordenó borrar a su sucesor de la historia 😱",
-    "claim": "Hatshepsut gobernó Egipto más tiempo que Cleopatra.",
-    "part_b_video_id": null,
-    "status": "awaiting_b",
-    "created_at": 1789518263.1728609
-  },
-  {
     "id": "k26xgxRk4jE-1789950261",
     "topic": "volcanoes and earthquakes",
     "part_a_video_id": "k26xgxRk4jE",
@@ -198,5 +188,15 @@
     "part_b_video_id": null,
     "status": "awaiting_b",
     "created_at": 1795998179.3381703
+  },
+  {
+    "id": "J1jxayY2MaM-1796171034",
+    "topic": "space",
+    "part_a_video_id": "J1jxayY2MaM",
+    "part_a_title": "¿La sonda que lleva 50 años y nadie sabe qué encontrará? 😱",
+    "claim": "Voyager 1 tardará 300 años en abandonar la nube de Oort.",
+    "part_b_video_id": null,
+    "status": "awaiting_b",
+    "created_at": 1796171034.9202232
   }
 ]
