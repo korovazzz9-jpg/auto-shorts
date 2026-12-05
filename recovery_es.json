@@ -1,57 +1,72 @@
 {
-  "pending": null,
-  "attempts": [
-    {
-      "id": "37502357976:1",
-      "at": "2026-10-06T17:17:58.519879+00:00",
-      "outcome": "published",
-      "resumed": false,
-      "title": "¿El rey hitita que se divorció de su reina para casarse con un volcán? 😱",
-      "episode": "2026-10-06T17:17:58.519879+00:00",
-      "slot": "2026-10-06T17:17:00+00:00",
-      "video_id": "xxW7VUtF8aw",
-      "selection": {
-        "filter_version": 3,
-        "retries": 0,
-        "retry_recovered": 0,
-        "unknown_usage_attempts": 0,
-        "retry_input_tokens": 0,
-        "retry_output_tokens": 0,
-        "retry_reasons": null,
-        "reused_selections": 0,
-        "extra_searches": 0,
-        "downloaded_scenes": 6,
-        "backup_scenes": 2,
-        "extra_input_tokens": 0,
-        "extra_output_tokens": 0,
-        "initial_scenes": 4,
-        "source_errors": null,
-        "source_candidates": {
-          "pexels": 50,
-          "pixabay": 5,
-          "coverr": 0
-        },
-        "downloaded_sources": {
-          "pexels": 6
-        },
-        "stock_cache_hits": 0,
-        "beats": 5,
-        "vetted": 4,
-        "cache_hits": 0,
-        "no_preview": 0,
-        "api_error": 0,
-        "unparsed": 0,
-        "rejected": 1,
-        "bypass": false,
-        "vision_calls": 5,
-        "no_candidates": 0,
-        "search_error": 0,
-        "input_tokens": 24748,
-        "output_tokens": 320,
-        "target_scenes": 6
-      },
-      "error": null
+  "pending": {
+    "data": {
+      "title": "¿La sonda que grabó un planeta en llamas desde adentro? 😱",
+      "title_opener": "question",
+      "title_intensity": "extreme",
+      "hook_text": "Un planeta ardiendo por dentro",
+      "hook_template": "sounds-fake",
+      "emotional_tone": "awe",
+      "script": "Una sonda cayó directo a un planeta y transmitió datos desde su atmósfera. Era Venus, 1985. La URSS lanzó las sondas Vega 1 y Vega 2 —cada una soltó un globo meteorológico que flotó 54 kilómetros sobre Venus durante 46 horas, registrando vientos de 240 kilómetros por hora y ácido sulfúrico en las nubes. Nunca antes ni después una misión flotó dentro de otro planeta. ¿Mandarías una sonda así hoy, sabiendo que nunca la recuperarías? Y exactamente así.",
+      "word_count": 79,
+      "search_summary": "Las sondas soviéticas Vega 1 y Vega 2 en 1985 lanzaron globos meteorológicos que flotaron dentro de la atmósfera de Venus durante 46 horas.",
+      "comment_question": "¿Vale la pena enviar una sonda que jamás regresa? 🚀",
+      "source_note": "NASA Solar System Exploration, misión Vega 1985",
+      "source_url": "https://solarsystem.nasa.gov/missions/vega-1/in-depth/",
+      "visual_card": null,
+      "loop_connectors": [
+        "why",
+        "how"
+      ],
+      "tags": [
+        "datos curiosos espacio",
+        "Venus atmósfera",
+        "sonda Vega 1985",
+        "misión soviética Venus",
+        "exploración espacial URSS",
+        "globo meteorológico Venus",
+        "hechos del espacio",
+        "curiosidades del universo",
+        "datos curiosos del espacio",
+        "venus sin atmósfera"
+      ],
+      "hashtags": [
+        "#shorts",
+        "#espaciocurioso",
+        "#Venus",
+        "#datoscuriosos",
+        "#exploraciónespacial"
+      ],
+      "video_queries": [
+        "Venus planet atmosphere surface",
+        "Soviet space probe launch 1985",
+        "weather balloon floating clouds",
+        "sulfuric acid clouds Venus NASA",
+        "space probe data transmission"
+      ],
+      "has_loop": true,
+      "topic": "space",
+      "structure": "historical-story",
+      "niche_styled": true,
+      "title_variant": "narrative",
+      "hashtag_position": "end"
     },
+    "pending_pair": null,
+    "pair_start_mode": false,
+    "selections": {
+      "571d70371584b19d3d88f37d7dd39749d03df60b0f17f3be49503f2c6a087d8a": [
+        {
+          "link": "https://videos.pexels.com/video-files/6501454/6501454-hd_1080_1920_30fps.mp4",
+          "id": 6501454,
+          "preview": "https://images.pexels.com/videos/6501454/pexels-photo-6501454.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=1200&w=630",
+          "source": "pexels"
+        }
+      ]
+    },
+    "status": "prepared",
+    "created": "2026-12-05T20:18:25.321316+00:00"
+  },
+  "attempts": [
     {
       "id": "37525280897:1",
       "at": "2026-10-06T20:17:57.483107+00:00",
@@ -15449,6 +15464,58 @@
         "target_scenes": 6
       },
       "error": null
+    },
+    {
+      "id": "47564495491:1",
+      "at": "2026-12-05T20:18:25.321316+00:00",
+      "outcome": "deferred",
+      "resumed": false,
+      "title": "¿La sonda que grabó un planeta en llamas desde adentro? 😱",
+      "episode": "2026-12-05T20:18:25.321316+00:00",
+      "slot": "2026-12-05T20:17:00+00:00",
+      "video_id": null,
+      "selection": {
+        "filter_version": 3,
+        "retries": 0,
+        "retry_recovered": 0,
+        "unknown_usage_attempts": 0,
+        "retry_input_tokens": 0,
+        "retry_output_tokens": 0,
+        "retry_reasons": null,
+        "reused_selections": 0,
+        "extra_searches": 3,
+        "downloaded_scenes": 1,
+        "backup_scenes": 0,
+        "extra_input_tokens": 13204,
+        "extra_output_tokens": 192,
+        "initial_scenes": 0,
+        "opening_vetted": false,
+        "source_errors": null,
+        "source_candidates": {
+          "pexels": 80,
+          "pixabay": 1,
+          "coverr": 0
+        },
+        "downloaded_sources": {
+          "pexels": 1
+        },
+        "stock_cache_hits": 0,
+        "beats": 8,
+        "vetted": 1,
+        "cache_hits": 0,
+        "no_preview": 0,
+        "api_error": 0,
+        "unparsed": 0,
+        "rejected": 7,
+        "bypass": false,
+        "vision_calls": 8,
+        "no_candidates": 0,
+        "search_error": 0,
+        "input_tokens": 35799,
+        "output_tokens": 512,
+        "target_scenes": 6
+      },
+      "error": "Добор сцен продолжается: 1/6. Сценарий и одобренные клипы сохранены для следующей попытки."
     }
   ]
 }
