@@ -61,63 +61,20 @@
           "preview": "https://images.pexels.com/videos/6501454/pexels-photo-6501454.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=1200&w=630",
           "source": "pexels"
         }
+      ],
+      "2e4efef88404ad01be95ae89530bfa394a84451e2e421e0911ee3c6cf044c781": [
+        {
+          "link": "https://videos.pexels.com/video-files/39974612/17060618_1080_1920_25fps.mp4",
+          "id": 39974612,
+          "preview": "https://images.pexels.com/videos/39974612/pexels-photo-39974612.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=1200&w=630",
+          "source": "pexels"
+        }
       ]
     },
     "status": "prepared",
     "created": "2026-12-05T20:18:25.321316+00:00"
   },
   "attempts": [
-    {
-      "id": "37525280897:1",
-      "at": "2026-10-06T20:17:57.483107+00:00",
-      "outcome": "published",
-      "resumed": false,
-      "title": "La mantis religiosa que le arranca la cabeza a su pareja al aparearse 😱",
-      "episode": "2026-10-06T20:17:57.483107+00:00",
-      "slot": "2026-10-06T20:17:00+00:00",
-      "video_id": "8ZPawjle7W0",
-      "selection": {
-        "filter_version": 3,
-        "retries": 0,
-        "retry_recovered": 0,
-        "unknown_usage_attempts": 0,
-        "retry_input_tokens": 0,
-        "retry_output_tokens": 0,
-        "retry_reasons": null,
-        "reused_selections": 0,
-        "extra_searches": 3,
-        "downloaded_scenes": 5,
-        "backup_scenes": 0,
-        "extra_input_tokens": 14190,
-        "extra_output_tokens": 144,
-        "initial_scenes": 3,
-        "source_errors": null,
-        "source_candidates": {
-          "pexels": 61,
-          "pixabay": 5,
-          "coverr": 0
-        },
-        "downloaded_sources": {
-          "pexels": 5
-        },
-        "stock_cache_hits": 0,
-        "beats": 7,
-        "vetted": 4,
-        "cache_hits": 0,
-        "no_preview": 0,
-        "api_error": 0,
-        "unparsed": 0,
-        "rejected": 3,
-        "bypass": false,
-        "vision_calls": 7,
-        "no_candidates": 0,
-        "search_error": 0,
-        "input_tokens": 33308,
-        "output_tokens": 295,
-        "target_scenes": 6
-      },
-      "error": null
-    },
     {
       "id": "37539596583:1",
       "at": "2026-10-06T22:17:55.332192+00:00",
@@ -15516,6 +15473,58 @@
         "target_scenes": 6
       },
       "error": "Добор сцен продолжается: 1/6. Сценарий и одобренные клипы сохранены для следующей попытки."
+    },
+    {
+      "id": "47576002123:1",
+      "at": "2026-12-05T22:17:56.694116+00:00",
+      "outcome": "deferred",
+      "resumed": true,
+      "title": "¿La sonda que grabó un planeta en llamas desde adentro? 😱",
+      "episode": "2026-12-05T20:18:25.321316+00:00",
+      "slot": "2026-12-05T22:17:00+00:00",
+      "video_id": null,
+      "selection": {
+        "filter_version": 3,
+        "retries": 0,
+        "retry_recovered": 0,
+        "unknown_usage_attempts": 0,
+        "retry_input_tokens": 0,
+        "retry_output_tokens": 0,
+        "retry_reasons": null,
+        "reused_selections": 1,
+        "extra_searches": 3,
+        "downloaded_scenes": 2,
+        "backup_scenes": 0,
+        "extra_input_tokens": 8804,
+        "extra_output_tokens": 128,
+        "initial_scenes": 1,
+        "opening_vetted": true,
+        "source_errors": null,
+        "source_candidates": {
+          "pexels": 70,
+          "pixabay": 1,
+          "coverr": 0
+        },
+        "downloaded_sources": {
+          "pexels": 2
+        },
+        "stock_cache_hits": 21,
+        "beats": 7,
+        "vetted": 1,
+        "cache_hits": 0,
+        "no_preview": 0,
+        "api_error": 0,
+        "unparsed": 0,
+        "rejected": 6,
+        "bypass": false,
+        "vision_calls": 7,
+        "no_candidates": 0,
+        "search_error": 0,
+        "input_tokens": 31399,
+        "output_tokens": 393,
+        "target_scenes": 6
+      },
+      "error": "Добор сцен продолжается: 2/6. Сценарий и одобренные клипы сохранены для следующей попытки."
     }
   ]
 }
