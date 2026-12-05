@@ -1,56 +1,5 @@
 [
   {
-    "title": "¿La tormenta que encendió el cielo de Arabia en 2015? 😱",
-    "title_opener": "question",
-    "title_intensity": "extreme",
-    "hook_text": "El cielo se incendió en pleno desierto",
-    "hook_template": "sounds-fake",
-    "emotional_tone": "awe",
-    "script": "Un desierto ardió bajo el peor ciclo tropical jamás registrado en el Golfo de Omán. En octubre de 2015, el ciclón Chapala descargó sobre Yemen más lluvia en 48 horas que en los últimos 10 años combinados. Ciudades de arena desaparecieron bajo ríos de lodo. Pero aquí viene lo absurdo: el mismo sistema cruzó hacia Arabia Saudita y convirtió el desierto de Rub' al-Jali en un lago temporal visible desde satélite. Mándasela a alguien que crea que en el desierto nunca llueve. Y de esta forma.",
-    "word_count": 80,
-    "search_summary": "El ciclón Chapala en 2015 descargó sobre Yemen más lluvia en 48 horas que en 10 años y formó lagos en el desierto de Arabia.",
-    "comment_question": "¿Cuántos sabían que el desierto más seco del mundo puede inundarse? 🌊",
-    "source_note": "NASA Earth Observatory, 2015",
-    "source_url": "https://earthobservatory.nasa.gov/images/86950/cyclone-chapala-strikes-yemen",
-    "visual_card": null,
-    "loop_connectors": [
-      "why",
-      "how"
-    ],
-    "tags": [
-      "clima extremo",
-      "ciclón Chapala 2015",
-      "tormenta en el desierto",
-      "Yemen inundación",
-      "Arabia Saudita lago",
-      "datos increíbles",
-      "fenómenos naturales",
-      "clima Arabia",
-      "clima extremo que nos espera",
-      "tormenta en el desierto cumbia"
-    ],
-    "hashtags": [
-      "#shorts",
-      "climaextremo",
-      "#datoscuriosos",
-      "#fenomenosnaturales",
-      "#desierto"
-    ],
-    "video_queries": [
-      "cyclone storm desert flooding",
-      "Cyclone Chapala Yemen 2015",
-      "flash flood desert Arabia",
-      "satellite image desert lake flood",
-      "sand city buried flood mud"
-    ],
-    "has_loop": true,
-    "topic": "extreme weather",
-    "structure": "myth-debunk",
-    "niche_styled": true,
-    "title_variant": "narrative",
-    "hashtag_position": "end"
-  },
-  {
     "title": "¿El cuervo que recuerda tu cara... y te cobra venganza? 😱",
     "title_opener": "question",
     "title_intensity": "extreme",
