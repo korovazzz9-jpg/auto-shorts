@@ -1,131 +1,6 @@
 {
-  "pending": {
-    "data": {
-      "title": "¿La sonda que grabó un planeta en llamas desde adentro? 😱",
-      "title_opener": "question",
-      "title_intensity": "extreme",
-      "hook_text": "Un planeta ardiendo por dentro",
-      "hook_template": "sounds-fake",
-      "emotional_tone": "awe",
-      "script": "Una sonda cayó directo a un planeta y transmitió datos desde su atmósfera. Era Venus, 1985. La URSS lanzó las sondas Vega 1 y Vega 2 —cada una soltó un globo meteorológico que flotó 54 kilómetros sobre Venus durante 46 horas, registrando vientos de 240 kilómetros por hora y ácido sulfúrico en las nubes. Nunca antes ni después una misión flotó dentro de otro planeta. ¿Mandarías una sonda así hoy, sabiendo que nunca la recuperarías? Y exactamente así.",
-      "word_count": 79,
-      "search_summary": "Las sondas soviéticas Vega 1 y Vega 2 en 1985 lanzaron globos meteorológicos que flotaron dentro de la atmósfera de Venus durante 46 horas.",
-      "comment_question": "¿Vale la pena enviar una sonda que jamás regresa? 🚀",
-      "source_note": "NASA Solar System Exploration, misión Vega 1985",
-      "source_url": "https://solarsystem.nasa.gov/missions/vega-1/in-depth/",
-      "visual_card": null,
-      "loop_connectors": [
-        "why",
-        "how"
-      ],
-      "tags": [
-        "datos curiosos espacio",
-        "Venus atmósfera",
-        "sonda Vega 1985",
-        "misión soviética Venus",
-        "exploración espacial URSS",
-        "globo meteorológico Venus",
-        "hechos del espacio",
-        "curiosidades del universo",
-        "datos curiosos del espacio",
-        "venus sin atmósfera"
-      ],
-      "hashtags": [
-        "#shorts",
-        "#espaciocurioso",
-        "#Venus",
-        "#datoscuriosos",
-        "#exploraciónespacial"
-      ],
-      "video_queries": [
-        "Venus planet atmosphere surface",
-        "Soviet space probe launch 1985",
-        "weather balloon floating clouds",
-        "sulfuric acid clouds Venus NASA",
-        "space probe data transmission"
-      ],
-      "has_loop": true,
-      "topic": "space",
-      "structure": "historical-story",
-      "niche_styled": true,
-      "title_variant": "narrative",
-      "hashtag_position": "end"
-    },
-    "pending_pair": null,
-    "pair_start_mode": false,
-    "selections": {
-      "571d70371584b19d3d88f37d7dd39749d03df60b0f17f3be49503f2c6a087d8a": [
-        {
-          "link": "https://videos.pexels.com/video-files/6501454/6501454-hd_1080_1920_30fps.mp4",
-          "id": 6501454,
-          "preview": "https://images.pexels.com/videos/6501454/pexels-photo-6501454.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=1200&w=630",
-          "source": "pexels"
-        }
-      ],
-      "2e4efef88404ad01be95ae89530bfa394a84451e2e421e0911ee3c6cf044c781": [
-        {
-          "link": "https://videos.pexels.com/video-files/39974612/17060618_1080_1920_25fps.mp4",
-          "id": 39974612,
-          "preview": "https://images.pexels.com/videos/39974612/pexels-photo-39974612.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=1200&w=630",
-          "source": "pexels"
-        }
-      ]
-    },
-    "status": "prepared",
-    "created": "2026-12-05T20:18:25.321316+00:00"
-  },
+  "pending": null,
   "attempts": [
-    {
-      "id": "37539596583:1",
-      "at": "2026-10-06T22:17:55.332192+00:00",
-      "outcome": "published",
-      "resumed": false,
-      "title": "¿El niño cananeo enterrado con sus propios asesinos en 1550 a.C.? 😱",
-      "episode": "2026-10-06T22:17:55.332192+00:00",
-      "slot": "2026-10-06T22:17:00+00:00",
-      "video_id": "wcZUfRITBbs",
-      "selection": {
-        "filter_version": 3,
-        "retries": 0,
-        "retry_recovered": 0,
-        "unknown_usage_attempts": 0,
-        "retry_input_tokens": 0,
-        "retry_output_tokens": 0,
-        "retry_reasons": null,
-        "reused_selections": 0,
-        "extra_searches": 0,
-        "downloaded_scenes": 6,
-        "backup_scenes": 1,
-        "extra_input_tokens": 0,
-        "extra_output_tokens": 0,
-        "initial_scenes": 5,
-        "source_errors": null,
-        "source_candidates": {
-          "pexels": 47,
-          "pixabay": 0,
-          "coverr": 0
-        },
-        "downloaded_sources": {
-          "pexels": 6
-        },
-        "stock_cache_hits": 0,
-        "beats": 5,
-        "vetted": 5,
-        "cache_hits": 0,
-        "no_preview": 0,
-        "api_error": 0,
-        "unparsed": 0,
-        "rejected": 0,
-        "bypass": false,
-        "vision_calls": 5,
-        "no_candidates": 0,
-        "search_error": 0,
-        "input_tokens": 21935,
-        "output_tokens": 320,
-        "target_scenes": 6
-      },
-      "error": null
-    },
     {
       "id": "37551151341:1",
       "at": "2026-10-07T00:17:52.300083+00:00",
@@ -15525,6 +15400,58 @@
         "target_scenes": 6
       },
       "error": "Добор сцен продолжается: 2/6. Сценарий и одобренные клипы сохранены для следующей попытки."
+    },
+    {
+      "id": "47586933121:1",
+      "at": "2026-12-06T00:18:15.147886+00:00",
+      "outcome": "abandoned",
+      "resumed": true,
+      "title": "¿La sonda que grabó un planeta en llamas desde adentro? 😱",
+      "episode": "2026-12-05T20:18:25.321316+00:00",
+      "slot": "2026-12-06T00:17:00+00:00",
+      "video_id": null,
+      "selection": {
+        "filter_version": 3,
+        "retries": 0,
+        "retry_recovered": 0,
+        "unknown_usage_attempts": 0,
+        "retry_input_tokens": 0,
+        "retry_output_tokens": 0,
+        "retry_reasons": null,
+        "reused_selections": 2,
+        "extra_searches": 3,
+        "downloaded_scenes": 2,
+        "backup_scenes": 0,
+        "extra_input_tokens": 8804,
+        "extra_output_tokens": 128,
+        "initial_scenes": 1,
+        "opening_vetted": true,
+        "source_errors": null,
+        "source_candidates": {
+          "pexels": 60,
+          "pixabay": 1,
+          "coverr": 0
+        },
+        "downloaded_sources": {
+          "pexels": 2
+        },
+        "stock_cache_hits": 18,
+        "beats": 6,
+        "vetted": 0,
+        "cache_hits": 0,
+        "no_preview": 0,
+        "api_error": 0,
+        "unparsed": 0,
+        "rejected": 6,
+        "bypass": false,
+        "vision_calls": 6,
+        "no_candidates": 0,
+        "search_error": 0,
+        "input_tokens": 26989,
+        "output_tokens": 384,
+        "target_scenes": 6
+      },
+      "error": "Эпизод брошен: 2/6 сцен после 3 попыток. Следующий прогон возьмёт новый сценарий."
     }
   ]
 }
