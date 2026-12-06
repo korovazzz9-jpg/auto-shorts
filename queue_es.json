@@ -1,55 +1,5 @@
 [
   {
-    "title": "¿La tormenta que encendió tornados en el océano Ártico? 😱",
-    "title_opener": "question",
-    "title_intensity": "extreme",
-    "hook_text": "Tornados donde no debería haberlos",
-    "hook_template": "sounds-fake",
-    "emotional_tone": "impossible",
-    "script": "Ahí mismo, sobre el Ártico, hay tornados girando sobre agua helada ahora mismo. Se llaman trombas polares. En enero de 2012, una tormenta de baja presión generó trombas activas a temperaturas de -30°C sobre el Mar de Barents. A esas temperaturas, el agua y el aire no deberían crear ese tipo de vórtice. Pero lo hacen, y más seguido cada año. ¿Tú dónde crees que es menos probable que exista un tornado? Por eso mismo.",
-    "word_count": 75,
-    "search_summary": "Trombas polares tornados árticos se forman sobre el Mar de Barents a temperaturas de -30°C en invierno.",
-    "comment_question": "¿En qué lugar del planeta crees que jamás podría formarse un tornado? 🌪️",
-    "source_note": "Norwegian Meteorological Institute, registros 2012",
-    "source_url": "https://www.met.no/en/topics/weather-and-climate/extreme-weather",
-    "visual_card": null,
-    "loop_connectors": [
-      "why",
-      "how"
-    ],
-    "tags": [
-      "tornados árticos",
-      "trombas polares",
-      "clima extremo",
-      "Mar de Barents",
-      "fenómenos meteorológicos raros",
-      "datos curiosos clima",
-      "tormentas invernales",
-      "datos en 30 segundos",
-      "clima extremo que nos espera"
-    ],
-    "hashtags": [
-      "#shorts",
-      "#climaextremo",
-      "#tornadosarticos",
-      "#datoscuriosos",
-      "#fenomenosnaturales"
-    ],
-    "video_queries": [
-      "polar waterspout arctic ocean",
-      "Arctic storm low pressure system",
-      "waterspout frozen sea winter",
-      "Barents Sea storm waves",
-      "tornado vortex cold water"
-    ],
-    "has_loop": true,
-    "topic": "extreme weather",
-    "structure": "happening-now",
-    "niche_styled": true,
-    "title_variant": "narrative",
-    "hashtag_position": "end"
-  },
-  {
     "title": "¿El terremoto de 1783 que creó un lago en 45 minutos? 😱",
     "title_opener": "question",
     "title_intensity": "extreme",
