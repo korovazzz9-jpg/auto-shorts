@@ -1,14 +1,14 @@
 {
   "outlier_counts": {
     "ancient history": 4,
-    "archaeological discoveries": 3,
+    "archaeological discoveries": 4,
     "ancient civilizations": 4,
     "historical mysteries": 5,
-    "the human body": 7,
+    "the human body": 6,
     "the ocean": 2,
     "evolution": 1,
-    "volcanoes and earthquakes": 5,
-    "space": 2,
+    "volcanoes and earthquakes": 4,
+    "space": 3,
     "future technology": 5,
     "the animal kingdom": 2,
     "extreme weather": 1,
@@ -16,9 +16,9 @@
   },
   "outlier_titles": {
     "ancient history": [
-      "DATO CURIOSO - LA NIÑA PERRO #shorts",
       "¿Por qué los mayas lanzaban bebés desde edificios? 🤯 #Shorts #hechos #datoscuriosos",
-      "Balduino IV: el hombre más fuerte de Medio Oriente  #BalduinoIV #datoscuriosos  #historiareal"
+      "Balduino IV: el hombre más fuerte de Medio Oriente  #BalduinoIV #datoscuriosos  #historiareal",
+      "Países en su MAYOR Extensión Histórica Pt. 2 🌎💥#shorts #viralvideo #historia"
     ],
     "archaeological discoveries": [
       "¿Por qué los mayas lanzaban bebés desde edificios? 🤯 #Shorts #hechos #datoscuriosos",
@@ -31,8 +31,8 @@
       "Datos Curiosos de Cleopatra, una Mujer Exótica #shorts"
     ],
     "historical mysteries": [
+      "Tres datos históricos alucinantes #historia #interesante #hechos",
       "✅ La verdadera historia de los tres cerditos 🐷💀 #short #shortsviral",
-      "El misterio de cómo se movían los Moai #shorts",
       "Los misterios del Amazonas #amazonas #mitos #leyendas #curiosidades #shortsviral"
     ],
     "the human body": [
@@ -49,12 +49,13 @@
     ],
     "volcanoes and earthquakes": [
       "🌍💥 El terremoto más potente #curiosidades #datoscuriosos",
-      "EL TSUNAMI MÁS GRANDE DE LA HISTORIA",
-      "¡Estos desastres naturales podrían destruir el mundo! 😱"
+      "¡Estos desastres naturales podrían destruir el mundo! 😱",
+      "la erupción del volcan vesubio en pompeya"
     ],
     "space": [
       "¿Por qué los mayas lanzaban bebés desde edificios? 🤯 #Shorts #hechos #datoscuriosos",
-      "LAS OLAS MÁS GRANDES DEL MUNDO? 😳 #datoscuriosos #curiosidades #shorts"
+      "LAS OLAS MÁS GRANDES DEL MUNDO? 😳 #datoscuriosos #curiosidades #shorts",
+      "😫El sonido del infierno grabado en un pozo #shorts #datoscuriosos #interesante"
     ],
     "future technology": [
       "Científicos EXPERIMENTOS CASEROS! 😱 #shorts",
@@ -98,12 +99,20 @@
       "ratio": 362.2
     },
     {
+      "topic": "space",
+      "title": "😫El sonido del infierno grabado en un pozo #shorts #datoscuriosos #interesante",
+      "video_id": "uzWQuEEtpKM",
+      "views": 598237,
+      "subs": 1790,
+      "ratio": 334.2
+    },
+    {
       "topic": "the human body",
       "title": "¿Por qué los lobos aúllan? #sabiasque #datoscuriosos #shorts #luna #lobo #aullidos",
       "video_id": "_cWnvHqBqm0",
-      "views": 3057190,
+      "views": 3068099,
       "subs": 9210,
-      "ratio": 331.9
+      "ratio": 333.1
     },
     {
       "topic": "space",
@@ -141,34 +150,26 @@
       "topic": "historical mysteries",
       "title": "✅ La verdadera historia de los tres cerditos 🐷💀 #short #shortsviral",
       "video_id": "QQ0sdApwJ0s",
-      "views": 5287542,
-      "subs": 19800,
-      "ratio": 267.0
-    },
-    {
-      "topic": "archaeological discoveries",
-      "title": "¿Encontraron el Arca de Noé en 2025? 😱 ¡Increíble descubrimiento en Turquía! #shorts #datoscuriosos",
-      "video_id": "hHTNpfzZ1lo",
-      "views": 42741,
-      "subs": 165,
-      "ratio": 259.0
+      "views": 5323478,
+      "subs": 19900,
+      "ratio": 267.5
     }
   ],
   "saturation": {
     "ancient history": 1000000,
-    "archaeological discoveries": 187839,
-    "ancient civilizations": 346809,
-    "shipwrecks and lost treasures": 1619,
-    "historical mysteries": 885166,
+    "archaeological discoveries": 178037,
+    "ancient civilizations": 332807,
+    "shipwrecks and lost treasures": 1610,
+    "historical mysteries": 861570,
     "the human body": 1000000,
     "the animal kingdom": 1000000,
     "the ocean": 1000000,
     "evolution": 1000000,
-    "volcanoes and earthquakes": 233729,
-    "extreme weather": 472788,
-    "natural wonders": 582636,
+    "volcanoes and earthquakes": 236433,
+    "extreme weather": 548553,
+    "natural wonders": 581537,
     "space": 1000000,
     "future technology": 298101
   },
-  "updated": "2026-11-30"
+  "updated": "2026-12-07"
 }
