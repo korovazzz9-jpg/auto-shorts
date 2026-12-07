@@ -1,15 +1,5 @@
 [
   {
-    "id": "k26xgxRk4jE-1789950261",
-    "topic": "volcanoes and earthquakes",
-    "part_a_video_id": "k26xgxRk4jE",
-    "part_a_title": "¿El volcán que enterró un ejército entero bajo el mar en 1650 a.C.? 😱",
-    "claim": "La erupción de Tera fue 10 veces más potente que Krakatoa.",
-    "part_b_video_id": "L2BUouTze3c",
-    "status": "resolved",
-    "created_at": 1789950261.220966
-  },
-  {
     "id": "bUUJKrloiBI-1790122994",
     "topic": "ancient civilizations",
     "part_a_video_id": "bUUJKrloiBI",
@@ -198,5 +188,15 @@
     "part_b_video_id": null,
     "status": "awaiting_b",
     "created_at": 1796171034.9202232
+  },
+  {
+    "id": "-ccr5cNSGzc-1796603085",
+    "topic": "volcanoes and earthquakes",
+    "part_a_video_id": "-ccr5cNSGzc",
+    "part_a_title": "¿El terremoto de 1783 que encendió volcanes a 1,500 km? 😱",
+    "claim": "El Vesubio ha entrado en erupción más de 50 veces desde el 79 d.C.",
+    "part_b_video_id": null,
+    "status": "awaiting_b",
+    "created_at": 1796603085.679914
   }
 ]
