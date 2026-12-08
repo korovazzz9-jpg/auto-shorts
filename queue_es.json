@@ -354,5 +354,55 @@
     "niche_styled": true,
     "title_variant": "narrative",
     "hashtag_position": "end"
+  },
+  {
+    "title": "¿El cráneo de Jericó habla… pero nadie sabe por qué? 😱",
+    "title_opener": "question",
+    "title_intensity": "extreme",
+    "hook_text": "Un cráneo con cara prestada",
+    "hook_template": "sounds-fake",
+    "emotional_tone": "creepy",
+    "script": "Un cráneo humano cubierto con una cara de yeso: eso encontraron en Jericó en 1953. Tenía ojos de concha, pómulos moldeados, piel simulada. Siete cráneos idénticos aparecieron en el mismo sitio, todos del 7000 a.C. Los arqueólogos asumen que era culto a los ancestros — pero ningún texto, ningún ritual registrado explica por qué reconstruían el rostro del muerto con tanta precisión. ¿Le daban cara a los muertos para hablar con ellos, o para que no pudieran irse? Mándalo al más listo que conozcas y pídele que lo explique. Y por eso exactamente.",
+    "word_count": 95,
+    "search_summary": "Cráneos de yeso de Jericó del 7000 a.C. cubren caras humanas con ojos de concha y nadie explica el ritual.",
+    "comment_question": "¿Le ponían cara a los muertos para invocarlos o para atraparlos? 💀",
+    "source_note": "British Museum, excavaciones Kathleen Kenyon, 1953",
+    "source_url": "https://www.britishmuseum.org/collection/object/W_1953-1014-5",
+    "visual_card": null,
+    "loop_connectors": [
+      "why",
+      "how"
+    ],
+    "tags": [
+      "cráneos de yeso jericó",
+      "descubrimientos arqueológicos",
+      "misterios arqueología",
+      "rituales del neolítico",
+      "datos curiosos historia",
+      "jericó 7000 ac",
+      "culto a los ancestros",
+      "datos en 30 segundos",
+      "descubrimientos arqueológicos de la biblia"
+    ],
+    "hashtags": [
+      "#shorts",
+      "datoscuriosos",
+      "#arqueología",
+      "#misterioshistóricos",
+      "#hechosinexplicables"
+    ],
+    "video_queries": [
+      "plastered skull Jericho ancient artifact",
+      "human skull reconstruction plaster face",
+      "shell eyes ancient burial artifact",
+      "Neolithic burial site excavation",
+      "archaeologist examining ancient skull"
+    ],
+    "has_loop": true,
+    "topic": "archaeological discoveries",
+    "structure": "unsolved-mystery",
+    "niche_styled": true,
+    "title_variant": "narrative",
+    "hashtag_position": "end"
   }
 ]
