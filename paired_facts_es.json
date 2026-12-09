@@ -1,15 +1,5 @@
 [
   {
-    "id": "bUUJKrloiBI-1790122994",
-    "topic": "ancient civilizations",
-    "part_a_video_id": "bUUJKrloiBI",
-    "part_a_title": "¿Los hititas firmaron el primer tratado de paz… con sus enemigos? 😱",
-    "claim": "La Batalla de Qadesh fue un empate que ambos bandos reclamaron como victoria.",
-    "part_b_video_id": "E6SGFjDmhfQ",
-    "status": "resolved",
-    "created_at": 1790122994.9920087
-  },
-  {
     "id": "yPkN8HsuA3I-1790555070",
     "topic": "historical mysteries",
     "part_a_video_id": "yPkN8HsuA3I",
@@ -198,5 +188,15 @@
     "part_b_video_id": null,
     "status": "awaiting_b",
     "created_at": 1796603085.679914
+  },
+  {
+    "id": "Ar6GlpkVvWM-1796775956",
+    "topic": "extreme weather",
+    "part_a_video_id": "Ar6GlpkVvWM",
+    "part_a_title": "La tormenta que convirtió lluvia en ácido en 1952 😱",
+    "claim": "El Gran Smog de 1952 mató más que el Blitz nazi en Londres.",
+    "part_b_video_id": null,
+    "status": "awaiting_b",
+    "created_at": 1796775956.534188
   }
 ]
