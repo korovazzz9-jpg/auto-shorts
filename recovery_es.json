@@ -1,114 +1,6 @@
 {
-  "pending": {
-    "data": {
-      "title": "¿El terremoto que levantó una isla entera 8 metros en 1 día? 😱",
-      "title_opener": "question",
-      "title_intensity": "extreme",
-      "hook_text": "Una isla entera subió de golpe",
-      "hook_template": "sounds-fake",
-      "emotional_tone": "impossible",
-      "script": "Un terremoto subió tierra firme 8 metros en cuestión de minutos — y nadie entiende por qué el suelo no colapsó después. El 25 de enero de 1914, el terremoto de Isla Shemya, en Alaska, levantó partes de la costa casi 8 metros en segundos. Los geólogos esperaban derrumbes masivos. No ocurrieron. El suelo simplemente quedó ahí, intacto, como si siempre hubiera estado a esa altura. Décadas de estudios sísmicos en las Aleutianas no explican por qué ese levantamiento fue tan violento y tan estable al mismo tiempo. ¿Cuál crees que es la explicación — porque la oficial no convence? Por eso mismo.",
-      "word_count": 100,
-      "search_summary": "El terremoto de 1964 en Alaska levantó la costa hasta 8 metros en segundos sin derrumbes posteriores.",
-      "comment_question": "¿Cómo sube el suelo 8 metros de golpe y no se derrumba? 🤯",
-      "source_note": "",
-      "source_url": "",
-      "visual_card": null,
-      "loop_connectors": [
-        "why",
-        "how"
-      ],
-      "tags": [
-        "terremoto Alaska",
-        "isla levantada terremoto",
-        "datos curiosos terremotos",
-        "curiosidades geología",
-        "fenómenos inexplicables",
-        "islas Aleutianas",
-        "datos en 30 segundos",
-        "terremotos extremos",
-        "terremoto alaska hoy",
-        "datos curiosos de los terremotos"
-      ],
-      "hashtags": [
-        "#shorts",
-        "#datoscuriosos",
-        "#terremoto",
-        "#geologiа",
-        "#misterio"
-      ],
-      "video_queries": [
-        "coastal uplift earthquake Alaska",
-        "earthquake ground rising coastline",
-        "Alaska Aleutian Islands aerial",
-        "seismologist examining cracked ground",
-        "earthquake aftermath stable cliff"
-      ],
-      "has_loop": true,
-      "topic": "volcanoes and earthquakes",
-      "structure": "unsolved-mystery",
-      "niche_styled": true,
-      "title_variant": "narrative",
-      "hashtag_position": "end"
-    },
-    "pending_pair": null,
-    "pair_start_mode": false,
-    "selections": {},
-    "status": "prepared",
-    "created": "2026-12-09T13:18:36.904983+00:00"
-  },
+  "pending": null,
   "attempts": [
-    {
-      "id": "38055133750:1",
-      "at": "2026-10-10T13:17:54.242935+00:00",
-      "outcome": "published",
-      "resumed": false,
-      "title": "La señal WOW de 1977 que nadie ha podido repetir 😱",
-      "episode": "2026-10-10T13:17:54.242935+00:00",
-      "slot": "2026-10-10T13:17:00+00:00",
-      "video_id": "Vb8Ri3KlJaQ",
-      "selection": {
-        "filter_version": 3,
-        "retries": 0,
-        "retry_recovered": 0,
-        "unknown_usage_attempts": 0,
-        "retry_input_tokens": 0,
-        "retry_output_tokens": 0,
-        "retry_reasons": null,
-        "reused_selections": 0,
-        "extra_searches": 0,
-        "downloaded_scenes": 6,
-        "backup_scenes": 0,
-        "extra_input_tokens": 0,
-        "extra_output_tokens": 0,
-        "initial_scenes": 6,
-        "source_errors": null,
-        "source_candidates": {
-          "pexels": 60,
-          "pixabay": 9,
-          "coverr": 0
-        },
-        "downloaded_sources": {
-          "pexels": 6
-        },
-        "stock_cache_hits": 0,
-        "beats": 6,
-        "vetted": 6,
-        "cache_hits": 0,
-        "no_preview": 0,
-        "api_error": 0,
-        "unparsed": 0,
-        "rejected": 0,
-        "bypass": false,
-        "vision_calls": 6,
-        "no_candidates": 0,
-        "search_error": 0,
-        "input_tokens": 29821,
-        "output_tokens": 283,
-        "target_scenes": 6
-      },
-      "error": null
-    },
     {
       "id": "38071104108:1",
       "at": "2026-10-10T17:17:52.684134+00:00",
@@ -15521,6 +15413,56 @@
         "target_scenes": 6
       },
       "error": "Добор сцен продолжается: 0/6. Сценарий и одобренные клипы сохранены для следующей попытки."
+    },
+    {
+      "id": "48395876393:1",
+      "at": "2026-12-09T20:18:05.518890+00:00",
+      "outcome": "abandoned",
+      "resumed": true,
+      "title": "¿El terremoto que levantó una isla entera 8 metros en 1 día? 😱",
+      "episode": "2026-12-09T13:18:36.904983+00:00",
+      "slot": "2026-12-09T20:17:00+00:00",
+      "video_id": null,
+      "selection": {
+        "filter_version": 3,
+        "retries": 0,
+        "retry_recovered": 0,
+        "unknown_usage_attempts": 8,
+        "retry_input_tokens": 0,
+        "retry_output_tokens": 0,
+        "retry_reasons": null,
+        "reused_selections": 0,
+        "extra_searches": 3,
+        "downloaded_scenes": 0,
+        "backup_scenes": 0,
+        "extra_input_tokens": 0,
+        "extra_output_tokens": 0,
+        "initial_scenes": 0,
+        "opening_vetted": false,
+        "source_errors": null,
+        "source_candidates": {
+          "pexels": 80,
+          "pixabay": 13,
+          "coverr": 0
+        },
+        "downloaded_sources": null,
+        "stock_cache_hits": 24,
+        "beats": 8,
+        "vetted": 0,
+        "cache_hits": 0,
+        "no_preview": 0,
+        "api_error": 8,
+        "unparsed": 0,
+        "rejected": 0,
+        "bypass": false,
+        "vision_calls": 8,
+        "no_candidates": 0,
+        "search_error": 0,
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "target_scenes": 6
+      },
+      "error": "Эпизод брошен: 0/6 сцен после 3 попыток. Следующий прогон возьмёт новый сценарий."
     }
   ]
 }
