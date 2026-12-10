@@ -97,6 +97,7 @@ jobs:
         run: python prepare_batch.py
 
       - name: Prepare ES queue
+        if: false  # ES paused by user; keep queue and infographic code for resume.
         working-directory: src
         env:
           CHANNEL: es

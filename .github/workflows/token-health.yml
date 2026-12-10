@@ -39,7 +39,7 @@ jobs:
           YT_CLIENT_ID_PT: ${{ secrets.YT_CLIENT_ID_PT }}
           YT_CLIENT_SECRET_PT: ${{ secrets.YT_CLIENT_SECRET_PT }}
           YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
-          YT_REFRESH_TOKEN_ES: ${{ secrets.YT_REFRESH_TOKEN_ES }}
+          # ES paused by user: omit its token so check_tokens.py skips it.
           YT_REFRESH_TOKEN_PT: ${{ secrets.YT_REFRESH_TOKEN_PT }}
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}

@@ -33,7 +33,7 @@ jobs:
         run: python monthly_insights.py
 
       - name: ES insights
-        if: always()
+        if: false  # ES paused by user.
         working-directory: src
         env:
           CHANNEL: es

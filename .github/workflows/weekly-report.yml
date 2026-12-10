@@ -24,6 +24,7 @@ jobs:
         run: pip install -r requirements.txt
 
       - name: ES report
+        if: false  # ES paused by user.
         working-directory: src
         env:
           CHANNEL: es

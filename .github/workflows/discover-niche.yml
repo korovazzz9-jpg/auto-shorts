@@ -49,6 +49,7 @@ jobs:
         run: python discover_niche_topics.py
 
       - name: Discover ES niche outliers
+        if: false  # ES paused by user.
         working-directory: src
         env:
           CHANNEL: es
@@ -83,7 +84,7 @@ jobs:
         run: python recreate_outlier.py
 
       - name: Recreate top ES outlier
-        if: always()
+        if: false  # ES paused by user.
         working-directory: src
         env:
           CHANNEL: es
